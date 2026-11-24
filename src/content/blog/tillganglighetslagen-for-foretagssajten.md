@@ -49,7 +49,7 @@ Du behöver inte kunna koda för att hitta de vanligaste bristerna. Fem kontroll
 
 **Läs formulären.** Varje fält ska ha en synlig etikett som är kopplad till fältet i koden. Står etiketten bara som grå platshållartext inne i fältet försvinner den när besökaren börjar skriva, och en skärmläsare har ofta inget att läsa upp. [MDN:s genomgång av tillgänglig HTML](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility/HTML) visar hur kopplingen ska se ut.
 
-**Granska bilderna.** Produktbilder och bilder som bär information behöver en alternativtext som beskriver vad bilden visar. Rent dekorativa bilder ska ha en tom alternativtext så att skärmläsaren hoppar över dem. Text som bara finns inbakad i en bild går inte att läsa för den som inte ser.
+**Granska bilderna.** Produktbilder och bilder som bär information behöver en alternativtext som beskriver vad bilden visar. Rent dekorativa bilder ska ha en tom alternativtext så att skärmläsaren hoppar över dem. Text som bara finns inbakad i en bild går inte att läsa för den som inte ser. Hur alternativtext och filnamn också hjälper bilderna i Google beskriver vi i [optimera bilder för hemsidan](/blogg/optimera-bilder-for-hemsidan/).
 
 **Kolla rubrikerna.** Sidan ska ha en riktig rubrikstruktur, inte bara text som ser stor ut. Skärmläsare låter användaren hoppa mellan rubriker ungefär som du skummar en sida med blicken. Utan struktur blir sidan ett enda långt textblock.
 

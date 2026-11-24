@@ -33,7 +33,7 @@ Alla tre går att mäta gratis i Googles verktyg PageSpeed Insights. Kör din eg
 
 Det finns hundra saker man kan optimera. De flesta ger marginell effekt. Dessa fyra ger nästan alltid mest.
 
-1. **Komprimera och rätt-dimensionera bilder.** Oftast den enskilt största boven. En bild på 3 megabyte som visas i ett litet kort borde vara 80 kilobyte. Använd modernt format som WebP och ladda inte bilder under sidans veck förrän de behövs.
+1. **Komprimera och rätt-dimensionera bilder.** Oftast den enskilt största boven. En bild på 3 megabyte som visas i ett litet kort borde vara 80 kilobyte. Använd modernt format som WebP och ladda inte bilder under sidans veck förrän de behövs. Hela arbetsgången, från format till laddordning, står i [så optimerar du bilder för hemsidan](/blogg/optimera-bilder-for-hemsidan/).
 
 2. **Ta bort skript du inte använder.** Många sajter drar in fem chattverktyg, tre analysverktyg och en bannerlösning som ingen längre minns varför den finns. Varje skript kostar. Rensa hårt. Var extra kritisk mot tillgänglighetsverktyg som läggs ovanpå sajten: de gör sidan tyngre utan att rätta grundfelen som [tillgänglighetslagen för webbutiker](/blogg/tillganglighetslagen-for-foretagssajten/) handlar om.
 
