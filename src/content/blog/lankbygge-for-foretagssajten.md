@@ -46,7 +46,7 @@ Bra länkbygge handlar om att ge andra ett skäl att länka. Det tar längre tid
 
 **Gör något värt att hänvisa till.** En egen undersökning, en användbar kalkylator eller en genomarbetad guide inom din nisch. Journalister och bloggare letar ständigt efter källor.
 
-**Använd befintliga relationer.** Leverantörer, partner, branschorganisationer och kunder har ofta en sida där samarbeten listas. Det är de enklaste länkarna att få, och de är relevanta per definition.
+**Använd befintliga relationer.** Leverantörer, partner, branschorganisationer och kunder har ofta en sida där samarbeten listas. Det är de enklaste länkarna att få, och de är relevanta per definition. För ett lokalt företag väger de dessutom in i den lokala rankingen, något vi går igenom i [så syns företaget lokalt med Google Företagsprofil](/blogg/google-foretagsprofil-lokal-seo/).
 
 **Syns i branschmedia.** En kommentar i en branschtidning, ett föredrag som läggs upp på arrangörens sajt eller en intervju i en podd ger ofta både länk och omnämnande.
 

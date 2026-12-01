@@ -23,7 +23,7 @@ Search Console ersätter inte Google Analytics. Analytics visar vad besökarna g
 
 Det första du lär dig är ofta att sajten syns på andra ord än du trodde. Ett företag som säljer redovisningstjänster kan upptäcka att den mesta trafiken kommer från en gammal artikel om momsdeklaration, inte från tjänstesidan.
 
-Data i rapporten sparas i 16 månader. Jämför gärna samma månad i fjol, så slipper du blanda ihop säsongsvariationer med verkliga förändringar.
+Data i rapporten sparas i 16 månader. Jämför gärna samma månad i fjol, så slipper du blanda ihop säsongsvariationer med verkliga förändringar. Rapporten visar bara trafiken till sajten. Samtal och vägbeskrivningar från kartan följer du i stället i statistiken för din [Google Företagsprofil](/blogg/google-foretagsprofil-lokal-seo/).
 
 ## Vilka sidor ligger precis utanför första sidan?
 
