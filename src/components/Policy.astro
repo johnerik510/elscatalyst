@@ -1,0 +1,26 @@
+---
+const { title, updated, updatedLabel = 'Senast uppdaterad' } = Astro.props;
+---
+<article class="policy">
+  <div class="wrap-narrow">
+    <header class="policy-head">
+      <h1>{title}</h1>
+      <p class="policy-date mono">{updatedLabel} {updated}</p>
+    </header>
+    <div class="prose"><slot /></div>
+  </div>
+</article>
+
+<style>
+  .policy { padding: 7rem 0 5rem; }
+  .policy-head h1 { font-size: clamp(2rem, 5vw, 3rem); font-weight: 700; letter-spacing: -0.03em; line-height: 1.1; margin-bottom: 0.6rem; overflow-wrap: anywhere; }
+  .policy-date { color: var(--text-dim); font-size: 0.85rem; margin-bottom: 2.5rem; }
+  .prose { font-size: 1.05rem; line-height: 1.75; color: #d7dde3; overflow-wrap: anywhere; }
+  .prose > :global(*) { max-width: 68ch; }
+  .prose :global(h2) { font-size: clamp(1.3rem, 3vw, 1.7rem); font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; color: var(--text); margin: 2.4rem 0 0.9rem; }
+  .prose :global(p) { margin-bottom: 1.2rem; }
+  .prose :global(a) { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+  .prose :global(strong) { color: var(--text); font-weight: 600; }
+  .prose :global(ul) { margin: 0 0 1.4rem 1.3rem; display: flex; flex-direction: column; gap: 0.5rem; }
+  .prose :global(li::marker) { color: var(--accent); }
+</style>

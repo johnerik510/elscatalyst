@@ -8,6 +8,7 @@ const {
   path = '/',
   ogImage = '/og-image.jpg',
   type = 'website',
+  lang = 'sv',
 } = Astro.props;
 
 const site = 'https://elscatalyst.se';
@@ -20,7 +21,7 @@ const nav = [
 ];
 ---
 <!DOCTYPE html>
-<html lang="sv">
+<html lang={lang}>
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -101,6 +102,7 @@ const nav = [
           <ul>
             <li><a href="/">Start</a></li>
             <li><a href="/blogg/">Journal</a></li>
+            <li><a href="/integritetspolicy/">Integritetspolicy</a></li>
           </ul>
         </div>
         <div class="footer-col">
