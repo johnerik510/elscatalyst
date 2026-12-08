@@ -52,7 +52,7 @@ Titta på mobilen först. Det är där de flesta besök sker, och det är där p
 
 ## Har Google hittat något allvarligt?
 
-Under Säkerhet och manuella åtgärder finns två rapporter som nästan alltid ska vara tomma. Manuella åtgärder visar om en person hos Google har bedömt att sajten bryter mot riktlinjerna, till exempel genom köpta länkar eller kopierat innehåll. Säkerhetsproblem visar om sajten har hackats eller sprider skadlig kod.
+Under Säkerhet och manuella åtgärder finns två rapporter som nästan alltid ska vara tomma. Manuella åtgärder visar om en person hos Google har bedömt att sajten bryter mot riktlinjerna, till exempel genom köpta länkar eller kopierat innehåll. Säkerhetsproblem visar om sajten har hackats eller sprider skadlig kod. Står det något där, följ stegen för [vad du gör när hemsidan är hackad](/blogg/hackad-hemsida/).
 
 Står det något här är det det viktigaste du gör den veckan. Google skickar också ett mejl till kontots ägare, så se till att rätt person faktiskt får de mejlen. Det är vanligt att kontot ligger på en tidigare anställd eller på byrån som byggde sajten.
 

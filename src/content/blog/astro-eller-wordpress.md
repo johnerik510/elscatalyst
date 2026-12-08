@@ -25,7 +25,7 @@ Om du eller din personal ska publicera nytt innehåll dagligen, direkt i ett gr�
 
 Om du behöver färdig funktionalitet snabbt finns det tiotusentals tillägg. Bokningssystem, medlemssidor, webbutiker. Mycket går att sätta ihop utan att skriva en rad kod.
 
-Priset för den flexibiliteten är prestanda och underhåll. Varje tillägg är kod som någon annan skrivit och som ska hållas uppdaterad. Säkerhetsuppdateringar kommer löpande och måste installeras. En WordPress-sajt som lämnas utan tillsyn blir långsam och sårbar med tiden.
+Priset för den flexibiliteten är prestanda och underhåll. Varje tillägg är kod som någon annan skrivit och som ska hållas uppdaterad. Säkerhetsuppdateringar kommer löpande och måste installeras. En WordPress-sajt som lämnas utan tillsyn blir långsam och sårbar med tiden, och vi har skrivit om [hur du upptäcker en hackad hemsida](/blogg/hackad-hemsida/) och stoppar intrånget.
 
 ## Där Astro är starkast
 
